@@ -1,0 +1,80 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.dashboard-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.job-card {
+  background: #1e1e1e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  border: 1px solid #333;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.match-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.match-good {
+  background-color: #22c55e;
+  color: #000;
+}
+
+.match-medium {
+  background-color: #facc15;
+  color: #000;
+}
+
+.job-meta {
+  margin: 10px 0;
+  color: #cfcfcf;
+}
+
+.job-desc {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.match-reason {
+  font-style: italic;
+  color: #9ca3af;
+  margin-bottom: 12px;
+}
+
+.apply-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.apply-btn:hover {
+  background-color: #1d4ed8;
+}
